@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – TechVista</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Custom Styles -->
+  <style>
+    /* ----- Bootstrap Overrides (Emerald / Teal) ----- */
+    :root {
+      --bs-primary: #0d9488;
+      --bs-primary-rgb: 13, 148, 136;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      scroll-behavior: smooth;
+    }
+    section {
+      padding: 5rem 0;
+    }
+    /* Navbar */
+    .navbar {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.92) !important;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.6rem;
+      letter-spacing: -0.5px;
+color: #0d9488 !important;
+    }
+    .nav-link {
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-link:hover,
+    .nav-link.active {
+      color: #0d9488 !important;
+    }
+    /* Page Banner */
+    .page-banner {
+      background: linear-gradient(135deg, #0d9488 0%, #059669 100%);
+      color: #fff;
+      padding: 7rem 0 3rem;
+      margin-top: 56px;
+    }
+    .page-banner h1 {
+      font-weight: 800;
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+    .breadcrumb-item a,
+    .breadcrumb-item.active {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+    }
+    .breadcrumb-item + .breadcrumb-item::before {
+      color: rgba(255, 255, 255, 0.5);
+    }
+    /* Form */
+    .form-control,
+    .form-select {
+      border-radius: 10px;
+      padding: 0.7rem 1rem;
+      border: 1px solid #dee2e6;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-control:focus,
+    .form-select:focus {
+border-color: #0d9488;
+      box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+    }
+    .btn-submit {
+      border-radius: 50px;
+      padding: 0.7rem 2.5rem;
+      font-weight: 600;
+    }
+    /* Contact Info Cards */
+    .info-card {
+      border: none;
+      border-radius: 16px;
+      transition: transform 0.25s, box-shadow 0.25s;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    .info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+    .info-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+    /* Footer */
+    footer {
+      background: #1a1a2e;
+      color: #aab;
+    }
+    footer a {
+      color: #aab;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+    @media (max-width: 768px) {
+      .page-banner {
+        text-align: center;
+        padding: 6rem 0 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-brightness-high-fill me-2"></i>TechVista</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a href="contact.html" class="btn btn-primary btn-sm rounded-pill px-4">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE BANNER ========== -->
+  <section class="page-banner">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Contact</li>
+        </ol>
+      </nav>
+      <h1>Get in Touch</h1>
+      <p class="lead col-lg-7">Have a project in mind? We'd love to hear from you. Reach out and let's start a conversation.</p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section>
+    <div class="container">
+      <div class="row g-5">
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <h3 class="fw-bold mb-1">Send us a Message</h3>
+          <p class="text-muted mb-4">We'll get back to you within 24 hours.</p>
+
+          <form action="https://formspree.io/f/yourFormID" method="POST" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="firstName" class="form-label fw-medium">First Name</label>
+                <input type="text" class="form-control" id="firstName" name="firstName" required />
+                <div class="invalid-feedback">First name is required.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="lastName" class="form-label fw-medium">Last Name</label>
+                <input type="text" class="form-control" id="lastName" name="lastName" required />
+                <div class="invalid-feedback">Last name is required.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label fw-medium">Email Address</label>
+                <input type="email" class="form-control" id="email" name="email" required />
+                <div class="invalid-feedback">Please provide a valid email.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label fw-medium">Phone (optional)</label>
+                <input type="tel" class="form-control" id="phone" name="phone" />
+              </div>
+              <div class="col-12">
+                <label for="subject" class="form-label fw-medium">Subject</label>
+                <select class="form-select" id="subject" name="subject" required>
+                  <option value="" disabled selected>Choose a topic</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="support">Technical Support</option>
+                  <option value="sales">Sales / Partnership</option>
+                  <option value="careers">Careers</option>
+                </select>
+                <div class="invalid-feedback">Please select a subject.</div>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label fw-medium">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                <div class="invalid-feedback">Please enter your message.</div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary btn-submit" type="submit">
+                  <i class="bi bi-send-fill me-2"></i>Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-5">
+          <div class="d-flex flex-column gap-4">
+            <div class="info-card p-4 d-flex gap-3">
+              <div class="info-icon bg-primary bg-opacity-10 text-primary">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Our Office</h6>
+                <p class="text-muted small mb-0">123 Tech Vista Blvd, Suite 400<br />San Francisco, CA 94105</p>
+              </div>
+            </div>
+
+            <div class="info-card p-4 d-flex gap-3">
+              <div class="info-icon bg-success bg-opacity-10 text-success">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Email Us</h6>
+                <p class="text-muted small mb-0">
+                  <a href="mailto:hello@techvista.com" class="text-decoration-none">hello@techvista.com</a><br />
+                  <a href="mailto:support@techvista.com" class="text-decoration-none">support@techvista.com</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="info-card p-4 d-flex gap-3">
+              <div class="info-icon bg-warning bg-opacity-10 text-warning">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Call Us</h6>
+                <p class="text-muted small mb-0">
+                  +1 (800) 555-0199<br />
+                  +1 (415) 555-0178
+                </p>
+              </div>
+            </div>
+
+            <div class="info-card p-4 d-flex gap-3">
+              <div class="info-icon bg-info bg-opacity-10 text-info">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Business Hours</h6>
+                <p class="text-muted small mb-0">
+                  Mon – Fri: 9:00 AM – 6:00 PM<br />
+                  Sat: 10:00 AM – 2:00 PM
+                </p>
+              </div>
+            </div>
+
+            <!-- Map placeholder (Bootstrap responsive embed) -->
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086789827433!2d-122.41941848468173!3d37.7749297797596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064df98a8b7%3A0x73d9b1c3b3b3b3b3!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1680000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5 class="fw-bold text-white"><i class="bi bi-brightness-high-fill me-2"></i>TechVista</h5>
+          <p class="small mt-2">Empowering businesses through innovative technology solutions. Let's build the future together.</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="fw-semibold text-white">Company</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-1"><a href="about.html">About</a></li>
+            <li class="mb-1"><a href="#">Careers</a></li>
+            <li class="mb-
